@@ -15,11 +15,10 @@ The application provides a complete quiz experience with timer-based questions, 
 - Restart quiz functionality
 
 ---
-
 ## Tech Stack
 - HTML5
 - CSS3
-- JavaScript (Vanilla JS)
+- JavaScript 
 
 ---
 
