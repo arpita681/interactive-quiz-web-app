@@ -6,10 +6,7 @@
 <title>Quiz App</title>
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- START -->
 <div id="startScreen" class="screen active">
 <div class="container">
 <h1>General Knowledge Quiz</h1>
@@ -17,29 +14,20 @@
 <button onclick="startQuiz()">Start Quiz</button>
 </div>
 </div>
-
-<!-- QUIZ -->
 <div id="quizScreen" class="screen">
 <div class="container">
-
 <div class="top">
 <span id="qCount"></span>
 <span id="timer"></span>
 </div>
-
 <div class="progressBar">
 <div id="progress"></div>
 </div>
-
 <div id="question"></div>
 <div id="options"></div>
-
 <button id="nextBtn" onclick="nextQuestion()">Next</button>
-
 </div>
 </div>
-
-<!-- RESULT -->
 <div id="resultScreen" class="screen">
 <div class="container">
 <h2 id="score"></h2>
@@ -48,7 +36,6 @@
 <button onclick="restart()">Restart</button>
 </div>
 </div>
-
 <script src="script.js"></script>
 </body>
 </html>
